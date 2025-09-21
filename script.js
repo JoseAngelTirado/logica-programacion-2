@@ -24,6 +24,6 @@ btn.addEventListener("click", () => {
     const tempFahrenheit = convertFahrenheit(temp);
 
     //mostramos en Dom
-    resultadoKelvin.textContent= `Kelvin ${tempKelvin} grados`;
-    resultadoFahrenheit.textContent= `Fahrenheit ${tempFahrenheit} grados`;
+    resultadoKelvin.textContent= `${tempKelvin} grados Kelvin`;
+    resultadoFahrenheit.textContent= `${tempFahrenheit} grados Fahrenheit `;
 });
